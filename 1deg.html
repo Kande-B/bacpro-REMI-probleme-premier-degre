@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Équations & Inéquations du 1er degré – Seconde Bac Pro REMI – Lycée Gustave Eiffel Varennes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: #003087;
+            color: white;
+            text-align: center;
+            padding: 1.8rem;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.3rem;
+        }
+
+        nav {
+            background: #0056b3;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 1.5rem;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        section {
+            background: white;
+            padding: 2rem;
+            margin-bottom: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #003087;
+            border-bottom: 3px solid #0056b3;
+            padding-bottom: 0.6rem;
+        }
+
+        h3 {
+            color: #0056b3;
+            margin-top: 1.5rem;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            margin: 1.5rem 0;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .exemple {
+            background: #e6f2ff;
+            padding: 1.2rem;
+            border-left: 6px solid #0056b3;
+            margin: 1.2rem 0;
+        }
+
+        .equation {
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-align: center;
+            margin: 1.8rem 0;
+            color: #d32f2f;
+        }
+
+        .reponse {
+            background: #e8f5e9;
+            padding: 1.2rem;
+            border-left: 6px solid #2e7d32;
+            margin: 1.2rem 0;
+            display: none;
+        }
+
+        button {
+            background: #2e7d32;
+            color: white;
+            border: none;
+            padding: 0.9rem 1.8rem;
+            font-size: 1.1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 0.8rem;
+        }
+
+        button:hover {
+            background: #1b5e20;
+        }
+
+        .recap {
+            background: #fffde7;
+            padding: 1.4rem;
+            border-left: 6px solid #fbc02d;
+            margin: 1.5rem 0;
+        }
+
+        .recap h4 {
+            margin-top: 0;
+            color: #ef6c00;
+        }
+
+        .a-retenir {
+            background: #f1f8e9;
+            padding: 1.4rem;
+            border: 1px solid #aed581;
+            border-radius: 5px;
+            margin: 1.8rem 0;
+        }
+
+        .a-retenir ul {
+            margin: 0.5rem 0 0 1.5rem;
+            padding-left: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #003087;
+            color: white;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.9rem;
+            }
+
+            nav a {
+                display: block;
+                margin: 1rem 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Équations & Inéquations du 1er degré</h1>
+        <p>Seconde Bac Pro REMI – Lycée Gustave Eiffel – Varennes-sur-Seine (77)</p>
+        <p>Module complet et autonome – Conforme programme officiel voie professionnelle (traduction, résolution,
+            vérification, applications REMI)</p>
+    </header>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#rappel">Rappel cycle 4</a>
+        <a href="#methode">Méthode</a>
+        <a href="#exemples">Exemples REMI</a>
+        <a href="#exercices">Exercices</a>
+    </nav>
+
+    <main>
+
+        <section id="accueil">
+            <h2>Bienvenue en seconde REMI !</h2>
+            <p>Objectif du module : traduire un problème professionnel (longueur de pièce, vitesse de coupe, tolérance
+                d'usinage, coût de production, pression hydraulique, temps de montage…) en une équation ou inéquation du
+                premier degré à une inconnue, puis la résoudre algébriquement et vérifier dans le contexte atelier.</p>
+            <p>Ce cours est conçu pour être lu intégralement sans obligatoirement regarder les vidéos : chaque
+                récapitulatif explique **tout le contenu clé** de la vidéo de façon autonome et détaillée.</p>
+
+            <h3>Vidéo d'introduction (5 min) – Les équations du 1er degré : pourquoi et comment ?</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/Ilpsm1EbVrA" title="Cours Résolution équation 1er degré"
+                    frameborder="0" allowfullscreen></iframe>
+            </div>
+            <p>(Source : Hans Amble – Maths au Lycée)</p>
+
+            <div class="recap">
+                <h4>Récapitulatif complet et autonome de la vidéo</h4>
+                <p>Une équation du premier degré est une égalité mathématique contenant une inconnue (souvent notée x)
+                    élevée à la puissance 1 (pas de x² ou plus). Formes courantes :</p>
+                <ul>
+                    <li>ax + b = c</li>
+                    <li>ax + b = cx + d (forme la plus fréquente en seconde)</li>
+                </ul>
+                <p>Le principe fondamental est l’**équilibre** : toute opération effectuée sur un membre de l’égalité
+                    doit être effectuée exactement de la même façon sur l’autre membre (comme équilibrer une balance
+                    mécanique ou une pression dans un circuit hydraulique).</p>
+                <p>Exemples simples expliqués :</p>
+                <ul>
+                    <li>x + 7 = 12 → Soustraire 7 des deux côtés → x = 12 − 7 = 5</li>
+                    <li>3x = 18 → Diviser les deux côtés par 3 → x = 18 / 3 = 6</li>
+                    <li>4x + 5 = 21 → Soustraire 5 → 4x = 16 → Diviser par 4 → x = 4</li>
+                    <li>−2x + 10 = 4 → Ajouter 2x aux deux côtés → 10 = 6x → Diviser par 6 → x = 10/6 = 5/3</li>
+                </ul>
+                <p>Étapes générales :</p>
+                <ol>
+                    <li>Isoler les termes contenant x d’un côté.</li>
+                    <li>Isoler l’inconnue seule.</li>
+                    <li>Vérifier la solution en la remettant dans l’équation initiale.</li>
+                </ol>
+                <p>En REMI, ces équations servent à calculer des valeurs précises : longueur d’une pièce à usiner,
+                    nombre de pièces dans un budget, vitesse de rotation d’un outil, tolérance maximale acceptée, etc.
+                    La vidéo insiste sur l’importance de toujours vérifier la cohérence professionnelle (ex. : pas de
+                    longueur négative, pas de temps négatif, unité correcte).</p>
+            </div>
+
+            <div class="a-retenir">
+                <h4>À retenir</h4>
+                <ul>
+                    <li>Équation du 1er degré : ax + b = cx + d</li>
+                    <li>Principe : équilibre des deux côtés (même opération partout)</li>
+                    <li>Étapes : isoler x → résoudre → vérifier par substitution</li>
+                    <li>En REMI : longueur, temps, coût, vitesse, tolérance, pression…</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="rappel">
+            <h2>Rappel cycle 4 → Seconde pro</h2>
+            <ul>
+                <li>Calcul littéral : développement (3(x + 2) = 3x + 6), réduction (5x – 2x + 7 = 3x + 7), factorisation
+                    simple.</li>
+                <li>Mise en équation simple : « deux fois un nombre plus 5 égale 17 » → 2x + 5 = 17.</li>
+                <li>Résolution des équations ax + b = 0 et ax = b.</li>
+                <li>Représentation sur la droite graduée : points pour solutions, intervalles pour inéquations.</li>
+            </ul>
+
+            <h3>Vidéo rappel : Résoudre une équation simple (méthode balance)</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/L6wv5ZtA8LY" title="Exercice résolution équation 1er degré"
+                    frameborder="0" allowfullscreen></iframe>
+            </div>
+            <p>(Source : jaicompris.com)</p>
+
+            <div class="recap">
+                <h4>Récapitulatif complet et autonome de la vidéo</h4>
+                <p>La méthode de la balance repose sur le fait que l’égalité reste vraie si on applique la même
+                    opération des deux côtés.</p>
+                <p>Étapes détaillées :</p>
+                <ol>
+                    <li>Identifier le terme contenant l’inconnue et l’isoler progressivement.</li>
+                    <li>Effectuer l’opération inverse : addition ↔ soustraction, multiplication ↔ division.</li>
+                </ol>
+                <p>Exemples traités pas à pas :</p>
+                <ul>
+                    <li>x + 9 = 15 → Soustraire 9 → x = 6</li>
+                    <li>x − 7 = 3 → Ajouter 7 → x = 10</li>
+                    <li>4x = 28 → Diviser par 4 → x = 7</li>
+                    <li>−5x = 20 → Diviser par −5 → x = −4</li>
+                    <li>6x + 8 = 38 → Soustraire 8 → 6x = 30 → Diviser par 6 → x = 5</li>
+                    <li>−3x − 12 = 9 → Ajouter 12 → −3x = 21 → Diviser par −3 → x = −7</li>
+                </ul>
+                <p>Règles importantes :</p>
+                <ul>
+                    <li>Quand on divise ou multiplie par un nombre négatif, le signe de l’inégalité change (mais ici on
+                        parle d’équations).</li>
+                    <li>Vérification systématique : remplacer x dans l’équation de départ pour confirmer.</li>
+                    <li>Ces bases simples sont la fondation pour traiter en seconde les équations avec parenthèses,
+                        fractions, termes en x des deux côtés, et inéquations.</li>
+                </ul>
+            </div>
+
+            <div class="a-retenir">
+                <h4>À retenir</h4>
+                <ul>
+                    <li>x + a = b → x = b − a</li>
+                    <li>x − a = b → x = b + a</li>
+                    <li>ax = b → x = b / a (a ≠ 0)</li>
+                    <li>ax + b = c → x = (c − b) / a</li>
+                    <li>Vérification : substitution + sens pro (positif, unité cohérente)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="methode">
+            <h2>Méthode de résolution (équation du 1er degré)</h2>
+            <ol>
+                <li>Choisir l’inconnue (ex. : x = longueur pièce, t = temps usinage, n = nombre de pièces…).</li>
+                <li>Traduire le problème en équation (les deux côtés représentent la même grandeur).</li>
+                <li>Développer les parenthèses si besoin (distributivité).</li>
+                <li>Réduire les termes semblables.</li>
+                <li>Regrouper tous les termes en x d’un côté, les constantes de l’autre.</li>
+                <li>Isoler x en appliquant l’opération inverse au coefficient.</li>
+                <li>Vérifier : substituer la valeur trouvée + vérifier le sens professionnel (positivité, unité,
+                    réalisme en atelier).</li>
+                <li>Pour inéquation : même principe + inversion du sens si multiplication/division par un négatif.</li>
+                <li>Outils numériques optionnels : tableur pour tester plusieurs valeurs, grapheur pour visualiser
+                    intervalles.</li>
+            </ol>
+
+            <p class="equation">Forme générale : ax + b = cx + d ou ax + b ≤ c</p>
+
+            <h3>Vidéo méthode complète (équation + mise en équation)</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/zPEFYGcDzQ8" title="Résoudre équation 1er degré Seconde"
+                    frameborder="0" allowfullscreen></iframe>
+            </div>
+            <p>(Source : cours Galilée)</p>
+
+            <div class="recap">
+                <h4>Récapitulatif complet et autonome de la vidéo</h4>
+                <p>La vidéo explique la résolution complète des équations du type ax + b = cx + d :</p>
+                <ol>
+                    <li>Regrouper les termes en x à gauche : ax − cx + b = d</li>
+                    <li>Regrouper les constantes à droite : (a − c)x = d − b</li>
+                    <li>Isoler x : x = (d − b) / (a − c) si a ≠ c</li>
+                </ol>
+                <p>Exemples détaillés :</p>
+                <ul>
+                    <li>5x + 8 = 2x + 20 → 5x − 2x = 20 − 8 → 3x = 12 → x = 4</li>
+                    <li>7x − 3 = 4x + 9 → 7x − 4x = 9 + 3 → 3x = 12 → x = 4</li>
+                    <li>2(3x − 1) + 5 = 4x + 11 → 6x − 2 + 5 = 4x + 11 → 6x + 3 = 4x + 11 → 6x − 4x = 11 − 3 → 2x = 8 →
+                        x = 4</li>
+                    <li>(x/2) + 3 = 5 → x/2 = 2 → x = 4</li>
+                </ul>
+                <p>Cas particuliers :</p>
+                <ul>
+                    <li>Si coefficient de x devient 0 : identité (ex. 2x + 4 = 2x + 4 → vrai pour tout x) ou
+                        contradiction (ex. 2x + 4 = 2x + 5 → faux)</li>
+                </ul>
+                <p>La vidéo montre aussi comment mettre en équation un problème concret (ex. : âge, prix, distance)
+                    avant de résoudre.</p>
+            </div>
+
+            <div class="a-retenir">
+                <h4>À retenir</h4>
+                <ul>
+                    <li>ax + b = cx + d → x = (d − b) / (a − c)</li>
+                    <li>Développement avant regroupement</li>
+                    <li>Cas sans solution ou infinité de solutions</li>
+                    <li>Vérification systématique + sens pro REMI</li>
+                </ul>
+            </div>
+
+            <!-- Ajoutez ici les autres vidéos et récaps si besoin -->
+
+        </section>
+
+        <!-- Les sections exemples et exercices restent identiques à la version précédente -->
+        <section id="exemples">
+            <h2>Exemples concrets REMI (usinage – chaudronnerie – montage – hydraulique)</h2>
+
+            <div class="exemple">
+                <p><strong>Usinage – Longueur de barre à couper</strong><br>
+                    Une barre de 2 400 mm doit fournir 12 pièces identiques + 8 mm de perte par coupe (11 coupes
+                    internes + 2 extrêmes = 13 pertes).<br>
+                    Quelle longueur x pour chaque pièce ?</p>
+                <p class="equation">12x + 13 × 8 = 2400</p>
+                <button onclick="this.nextElementSibling.style.display='block'">Voir résolution</button>
+                <div class="reponse">
+                    <p>12x + 104 = 2400<br>12x = 2296<br>x = 2296 / 12 ≈ 191,33 mm</p>
+                    <p>Vérif : 12×191,33 + 104 ≈ 2296 + 104 = 2400 OK. Sens pro : arrondi à 191,3 mm pour précision CNC.
+                    </p>
+                </div>
+            </div>
+
+            <div class="exemple">
+                <p><strong>Usinage – Vitesse de coupe</strong><br>
+                    Vc = π × D × N / 1000 (m/min). D = 40 mm, Vc mesurée 126 m/min. Quelle est la vitesse N (tr/min) ?
+                </p>
+                <p class="equation">126 = (3,14 × 40 × N) / 1000</p>
+                <button onclick="this.nextElementSibling.style.display='block'">Solution</button>
+                <div class="reponse">
+                    <p>126 × 1000 = 3,14 × 40 × N<br>126000 = 125,6 N<br>N ≈ 126000 / 125,6 ≈ 1003 tr/min</p>
+                    <p>Vérif : recalcul Vc avec N=1003 → OK. Pro : ajuster tour pour éviter surchauffe outil.</p>
+                </div>
+            </div>
+
+            <div class="exemple">
+                <p><strong>Chaudronnerie – Quantité de tôle</strong><br>
+                    Tôle à 55 €/m² + 140 € fixe découpe. Budget total 470 €. Combien de m² s max ? (Inéquation)</p>
+                <p class="equation">55s + 140 ≤ 470</p>
+                <button onclick="this.nextElementSibling.style.display='block'">Solution</button>
+                <div class="reponse">
+                    <p>55s ≤ 330<br>s ≤ 330 / 55 = 6 m²</p>
+                    <p>Sur droite graduée : s ∈ [0 ; 6]. Pro : optimiser pour minimiser chutes.</p>
+                </div>
+            </div>
+
+            <div class="exemple">
+                <p><strong>Chaudronnerie – Épaisseur plaque</strong><br>
+                    Une plaque pèse 7,85 kg/m² par mm d'épaisseur + 2 kg fixe (bords). Poids total 45 kg pour 5 m².
+                    Quelle épaisseur e ?</p>
+                <p class="equation">5 × (7,85 e) + 2 = 45</p>
+                <button onclick="this.nextElementSibling.style.display='block'">Solution</button>
+                <div class="reponse">
+                    <p>39,25 e + 2 = 45<br>39,25 e = 43<br>e ≈ 1,1 mm</p>
+                </div>
+            </div>
+
+            <div class="exemple">
+                <p><strong>Montage – Temps de fabrication</strong><br>
+                    Opérateur monte 20 ensembles/h + 30 min préparation. Pour 80 ensembles, temps total t (heures) ?</p>
+                <p class="equation">20 (t - 0,5) = 80</p>
+                <button onclick="this.nextElementSibling.style.display='block'">Solution</button>
+                <div class="reponse">
+                    <p>20t - 10 = 80<br>20t = 90<br>t = 4,5 h</p>
+                </div>
+            </div>
+
+            <div class="exemple">
+                <p><strong>Montage – Tolérance assemblage</strong><br>
+                    Jeu max 0,2 mm pour assemblage. Jeu mesuré j > 0,15 mm = défaut. Traduire inéquation et représenter.
+                </p>
+                <p class="equation">0 ≤ j ≤ 0,2</p>
+                <p>Pro : si j > 0,2, ajuster pièces pour éviter vibrations.</p>
+            </div>
+
+            <div class="exemple">
+                <p><strong>Hydraulique (REMI) – Pression circuit</strong><br>
+                    Pression P diminue de 0,8 bar/m de flexible + 5 bars fixe. Pour 15 m, P finale 12 bars. Quelle P
+                    initiale ?</p>
+                <p class="equation">P - 0,8×15 - 5 = 12</p>
+                <button onclick="this.nextElementSibling.style.display='block'">Solution</button>
+                <div class="reponse">
+                    <p>P - 12 - 5 = 12<br>P = 29 bars</p>
+                </div>
+            </div>
+
+            <div class="exemple">
+                <p><strong>Hydraulique – Débit fluide</strong><br>
+                    Débit Q = 0,5 L/min par cylindre + 2 L/min fixe. Pour Q total ≤ 10 L/min, combien de cylindres c max
+                    ?</p>
+                <p class="equation">0,5c + 2 ≤ 10</p>
+                <button onclick="this.nextElementSibling.style.display='block'">Solution</button>
+                <div class="reponse">
+                    <p>0,5c ≤ 8<br>c ≤ 16</p>
+                </div>
+            </div>
+
+            <h3>Vidéo : Mettre un problème en équation (contexte pro proche)</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/Zag3nrT10GA"
+                    title="Résoudre problème avec équation 1er degré" frameborder="0" allowfullscreen></iframe>
+            </div>
+            <div class="recap">
+                <h4>Récapitulatif de la vidéo</h4>
+                <p>La vidéo montre comment traduire un problème réel en équation (ex. : budgets, quantités), résoudre et
+                    vérifier. Elle relie à des contextes proches de REMI (calculs proportionnels, pertes), pour motiver
+                    l'application en atelier.</p>
+            </div>
+
+            <div class="a-retenir">
+                <h4>À retenir</h4>
+                <ul>
+                    <li>Traduire : identifier inconnue, termes proportionnels (ax), fixes (b).</li>
+                    <li>Exemples REMI : longueur = (total - pertes)/nombre ; coût ≤ budget → inéquation.</li>
+                    <li>Toujours vérifier + représenter graphiquement pour inéquations.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="exercices">
+            <h2>Exercices à réaliser (papier, tableur ou grapheur)</h2>
+            <ol>
+                <li>Barre 3000 mm, 15 pièces + 10 mm perte/coupe. Longueur x/pièce ?</li>
+                <li>Vc = π D N /1000 ≤ 200 m/min, D=60 mm. N max ? (Inéquation)</li>
+                <li>Coût 120 € fixe + 28 €/h machine. Budget 400 €. Heures h max ?</li>
+                <li>Pression P - 1,5×longueur - 4 = 15. Pour 20 m, P initiale ?</li>
+                <li>Temps montage 25 ensembles/h + 45 min prep. Pour 120 ensembles, t total ?</li>
+                <li>Tolérance épaisseur 2 mm ± 0,05 mm. Inéquation + droite graduée.</li>
+                <li>Crée ton problème REMI (TP/stage) : pose équation/inéquation, résous, vérifie.</li>
+            </ol>
+            <p>→ Pour chaque, vérifie sens pro + place sur droite si inéquation.</p>
+
+            <div class="a-retenir">
+                <h4>À retenir pour les exercices</h4>
+                <ul>
+                    <li>Choisir méthode : algèbre pour exactitude, tableur pour tests rapides.</li>
+                    <li>Si pas de solution : analyser cause pro (budget insuffisant, etc.).</li>
+                </ul>
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>Conçu pour les élèves de seconde Bac Pro REMI – Lycée Gustave Eiffel Varennes-sur-Seine<br>Mis à jour 2026 –
+            Cours complet et autonome</p>
+    </footer>
+
+</body>
+
+</html>
